@@ -1,7 +1,7 @@
 # Goal
-Sniff NFC traffic
+Capture NFC traffic
 
-# Setup
+# Hardware Tools
 1. 13.56MHz NFC antenna
 2. SMA male cable
 3. airspy mini
@@ -9,7 +9,7 @@ Sniff NFC traffic
 5. NFC-enabled smartphone
 6. Serial Bluetooth Terminal app
 
-# Tools
+# Software Tools
 1. 64-bit installer for the Microsoft Visual C++ Redistributable (2010 version and latest version)
 2. airspy host tools
 3. nfc-lab
